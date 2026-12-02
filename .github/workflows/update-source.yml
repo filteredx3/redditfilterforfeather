@@ -1,1 +1,40 @@
+name: Update Feather Source
 
+on:
+  schedule:
+    # Toutes les 6 heures (0h, 6h, 12h, 18h UTC)
+    - cron: '0 */6 * * *'
+  workflow_dispatch: # Permet de lancer le workflow manuellement
+
+permissions:
+  contents: write # Nécessaire pour commit et push
+
+jobs:
+  update-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run source builder
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/build_source.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add repo.json
+          # Vérifie s'il y a des changements avant de commit
+          if git diff --staged --quiet; then
+            echo "Aucun changement détecté. Rien à commit."
+          else
+            git commit -m "🤖 Mise à jour auto du repo.json (dernière release RedditFilter)"
+            git push
+          fi
