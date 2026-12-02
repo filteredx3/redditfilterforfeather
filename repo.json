@@ -1,0 +1,32 @@
+{
+  "name": "RedditFilter Repo",
+  "identifier": "com.surrel14.redditfilter.repo",
+  "apiVersion": "v2",
+  "subtitle": "Builds de Reddit Deluxe avec filtrage",
+  "description": "Dépôt pour Reddit Deluxe, un client Reddit modifié avec fonction de filtrage du contenu.",
+  "iconURL": "https://github.com/surrel14/RedditFilter/raw/main/icon.png",
+  "website": "https://github.com/surrel14/RedditFilter",
+  "sourceURL": "",
+  "apps": [
+    {
+      "name": "Reddit Deluxe",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "surrel14",
+      "subtitle": "Filtrage du contenu Reddit",
+      "category": "social",
+      "version": "2026.40.0",
+      "versionDate": "2026-10-07T18:46:26Z",
+      "versionDescription": "Version 2026.40.0",
+      "downloadURL": "https://github.com/surrel14/RedditFilter/releases/download/v2026.40.0/RedditDeluxe_v2026.40.0.ipa",
+      "size": 139614818,
+      "localizedDescription": "Client Reddit modifié avec options de filtrage avancées.",
+      "iconURL": "https://github.com/surrel14/RedditFilter/raw/main/icon.png",
+      "tintColor": "#FF4500",
+      "screenshotURLs": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
