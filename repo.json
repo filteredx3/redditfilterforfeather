@@ -4,7 +4,7 @@
   "apiVersion": "v2",
   "subtitle": "Builds de Reddit Deluxe avec filtrage",
   "description": "Dépôt pour Reddit Deluxe, un client Reddit modifié avec fonction de filtrage du contenu.",
-  "iconURL": "https://github.com/surrel14/RedditFilter/raw/main/icon.png",
+  "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/f9/23/6cf923bd-bf43-ba37-f8d1-35a11f8fc685/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "website": "https://github.com/surrel14/RedditFilter",
   "sourceURL": "",
   "apps": [
@@ -20,7 +20,7 @@
       "downloadURL": "https://github.com/surrel14/RedditFilter/releases/download/v2026.40.0/RedditDeluxe_v2026.40.0.ipa",
       "size": 139614818,
       "localizedDescription": "Client Reddit modifié avec options de filtrage avancées.",
-      "iconURL": "https://github.com/surrel14/RedditFilter/raw/main/icon.png",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/f9/23/6cf923bd-bf43-ba37-f8d1-35a11f8fc685/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "tintColor": "#FF4500",
       "screenshotURLs": [],
       "appPermissions": {
